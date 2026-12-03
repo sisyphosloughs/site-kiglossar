@@ -13,6 +13,7 @@ export default defineConfig({
     ],
   },
   feedback: false,
+  export: true,
   footer: {
     copyright: `${new Date().getFullYear()} Benjamin Brücker`,
     links: [
